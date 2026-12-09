@@ -475,3 +475,15 @@ header h1 {
     background: #254b35;
     transform: scale(1.05);
 }
+
+/* Mobile background image adjustment */
+
+@media (max-width: 600px) {
+
+    .hero {
+        background-size: cover;
+        background-position: center center;
+        min-height: 75vh;
+    }
+
+}
