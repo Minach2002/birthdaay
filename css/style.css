@@ -1,0 +1,477 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8faf7;
+    color: #244b3a;
+}
+
+/* Password Screen */
+
+#login-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e5f0e8, #f8faf7);
+}
+
+.login-card {
+    background: white;
+    padding: 55px 40px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(36, 75, 58, 0.10);
+}
+
+.heart {
+    font-size: 45px;
+    color: #8aaf98;
+    margin-bottom: 20px;
+}
+
+.login-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.login-card p {
+    color: #78877c;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce8df;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #719b7e;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #426e52;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #294e38;
+    transform: translateY(-2px);
+}
+
+#error-message {
+    color: #c45b5b;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* Birthday Screen */
+
+.hidden {
+    display: none !important;
+}
+
+header {
+    background: #a4c9ae;
+    text-align: center;
+    padding: 22px;
+}
+
+header h1 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 5px;
+    font-size: 28px;
+}
+
+.hero {
+    min-height: calc(100vh - 75px);
+    background:
+        linear-gradient(rgba(15, 40, 27, 0.50),
+                        rgba(15, 40, 27, 0.60)),
+        url('../assets/images/boyfriend.jpeg') center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.hero-content button {
+    background: #a4c9ae;
+    color: #244b3a;
+}
+
+.hero-content button:hover {
+    background: white;
+}
+
+#celebration-message {
+    text-align: center;
+    padding: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 21px;
+        letter-spacing: 3px;
+    }
+
+    .login-card {
+        padding: 40px 25px;
+    }
+
+}
+
+/* Birthday Popup */
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 40, 27, 0.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+    padding: 20px;
+}
+
+.popup-card {
+    background: #fafffb;
+    padding: 45px 35px;
+    max-width: 480px;
+    width: 100%;
+
+    text-align: center;
+    border-radius: 20px;
+
+    animation: popupAppear 0.6s ease;
+}
+
+.popup-decoration {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.popup-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #315c40;
+    margin-bottom: 20px;
+}
+
+.apology {
+    color: #718477;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+@keyframes popupAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* LOVE LETTER SECTION */
+
+.letter-section {
+    background: #eef4ef;
+    padding: 100px 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter-container {
+    background: #fffefa;
+    max-width: 800px;
+    width: 100%;
+    padding: 65px 75px;
+    border-radius: 5px;
+
+    box-shadow:
+        0 15px 50px rgba(36, 75, 58, 0.08);
+}
+
+.letter-top {
+    text-align: center;
+    color: #83a88e;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.letter-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #315c40;
+    text-align: center;
+}
+
+.letter-divider {
+    text-align: center;
+    color: #91b69b;
+    font-size: 28px;
+    margin: 25px 0 35px;
+}
+
+.letter-content {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 2;
+    color: #52675a;
+}
+
+.letter-content p {
+    margin-bottom: 25px;
+}
+
+.letter-ending {
+    margin-top: 45px;
+    text-align: right;
+    color: #718c78;
+}
+
+.letter-ending h3 {
+    font-family: 'Playfair Display', serif;
+    color: #315c40;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.letter-heart {
+    color: #91b69b;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .letter-container {
+        padding: 40px 25px;
+    }
+
+    .letter-container h2 {
+        font-size: 29px;
+    }
+
+    .letter-content {
+        font-size: 16px;
+    }
+
+}
+
+/* ==============================
+   MYSTERY GIFTS GAME
+============================== */
+
+.mystery-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f5f8f2;
+}
+
+.game-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    color: #789477;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.game-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #254b35;
+    margin: 15px 0;
+}
+
+.game-heading p {
+    color: #687568;
+    line-height: 1.8;
+}
+
+.gift-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.gift-box {
+    width: 130px;
+    height: 145px;
+    border: 1px solid #d6e2d2;
+    border-radius: 18px;
+    background: white;
+    color: #365c42;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gift-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(40, 80, 50, 0.12);
+}
+
+.gift-emoji {
+    font-size: 48px;
+}
+
+.gift-message {
+    max-width: 600px;
+    margin: 35px auto 0;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    color: #365c42;
+    font-size: 18px;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(40, 80, 50, 0.08);
+}
+
+.final-surprise {
+    margin: 40px auto 0;
+    color: #254b35;
+    line-height: 1.8;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+    .gift-container {
+        gap: 15px;
+    }
+
+    .gift-box {
+        width: 110px;
+        height: 125px;
+    }
+
+    .game-heading h2 {
+        font-size: 28px;
+    }
+}
+
+/* LOVE METER */
+
+.love-meter-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fffaf5;
+}
+
+.love-meter-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 40px 25px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(40, 80, 50, 0.1);
+}
+
+.heart-container {
+    margin: 20px;
+}
+
+.heart {
+    font-size: 100px;
+    display: inline-block;
+    transform: scale(1);
+    transition: transform 0.5s ease;
+}
+
+#love-percentage {
+    font-size: 42px;
+    color: #d45b78;
+    margin: 15px;
+}
+
+#love-message {
+    color: #687568;
+    min-height: 50px;
+    line-height: 1.7;
+}
+
+#love-button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #365c42;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#love-button:hover {
+    background: #254b35;
+    transform: scale(1.05);
+}
